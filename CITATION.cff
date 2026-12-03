@@ -1,33 +1,37 @@
 cff-version: 1.2.0
-message: "If you use EffiSkill, please cite the paper."
-title: "EffiSkill"
+message: If you use EffiSkill, please cite the paper.
+title: EffiSkill
 type: software
 version: 1.0.0
 date-released: 2026-11-13
 license: MIT
-url: "https://github.com/zimuwang-real/EffiSkill"
-repository-code: "https://github.com/zimuwang-real/EffiSkill"
-authors: &authors
-  - family-names: Wang
-    given-names: Zimu
-  - family-names: Shi
-    given-names: Yuling
-  - family-names: Li
-    given-names: Mengfan
-  - family-names: Liu
-    given-names: Zijun
-  - family-names: Zhang
-    given-names: Jie M.
-  - family-names: Wan
-    given-names: Chengcheng
-  - family-names: Gu
-    given-names: Xiaodong
+url: https://github.com/zimuwang-real/EffiSkill
+repository-code: https://github.com/zimuwang-real/EffiSkill
+authors: &id001
+- family-names: Wang
+  given-names: Zimu
+- family-names: Shi
+  given-names: Yuling
+- family-names: Li
+  given-names: Mengfan
+- family-names: Liu
+  given-names: Zijun
+- family-names: Zhang
+  given-names: Jie M.
+- family-names: Wan
+  given-names: Chengcheng
+- family-names: Gu
+  given-names: Xiaodong
 preferred-citation:
-  type: conference-paper
-  title: "Automated Code Efficiency Optimization via Agent Skill Mining"
-  authors: *authors
-  collection-title: "Findings of the Association for Computational Linguistics: EACL 2027"
-  year: 2027
+  type: article
+  title: Automated Code Efficiency Optimization via Agent Skill Mining
+  authors: *id001
+  journal: arXiv preprint arXiv:2603.27850
+  year: 2026
+  date-published: '2026-03-29'
+  doi: 10.48550/arXiv.2603.27850
+  url: https://arxiv.org/abs/2603.27850
+  notes: Preprint; accepted to Findings of EACL 2027
   identifiers:
-    - type: other
-      value: "arXiv:2603.27850"
+  - type: other
+    value: arXiv:2603.27850
