@@ -91,14 +91,19 @@ mining](docs/mining.md) for input formats and options.
 
 ## Citation
 
+The current public record is the 2026 arXiv preprint, accepted to Findings of EACL 2027. The earlier title, *EffiSkill: Agent Skill Based Automated Code Efficiency Optimization*, refers to the same arXiv ID.
+
 ```bibtex
-@inproceedings{wang2027effiskill,
-  title     = {Automated Code Efficiency Optimization via Agent Skill Mining},
-  author    = {Wang, Zimu and Shi, Yuling and Li, Mengfan and Liu, Zijun and Zhang, Jie M. and Wan, Chengcheng and Gu, Xiaodong},
-  booktitle = {Findings of the Association for Computational Linguistics: EACL 2027},
-  year      = {2027},
-  eprint    = {2603.27850},
-  archivePrefix = {arXiv}
+@article{wang2026automatedcodeefficiencyoptimization,
+  title         = {{Automated Code Efficiency Optimization via Agent Skill Mining}},
+  author        = {Wang, Zimu and Shi, Yuling and Li, Mengfan and Liu, Zijun and Zhang, Jie M. and Wan, Chengcheng and Gu, Xiaodong},
+  year          = {2026},
+  journal       = {arXiv preprint arXiv:2603.27850},
+  doi           = {10.48550/arXiv.2603.27850},
+  url           = {https://arxiv.org/abs/2603.27850},
+  eprint        = {2603.27850},
+  archivePrefix = {arXiv},
+  note          = {Preprint; accepted to Findings of EACL 2027}
 }
 ```
 
